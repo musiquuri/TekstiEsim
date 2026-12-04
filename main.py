@@ -1,6 +1,6 @@
 #Haetaan enter_forest metodi forest.py tiedostosta
 from forest import enter_forest
-from shop import open_shop
+from shop_dev import open_shop
 
 print("Welcome to play very very funny game")
 print("this is new branch")
