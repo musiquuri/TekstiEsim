@@ -1,4 +1,5 @@
 def enter_forest():
+    print("Be carefull now")
     print("You enter the forest")
     print("A very big and angry troll appears front of you!")
 
