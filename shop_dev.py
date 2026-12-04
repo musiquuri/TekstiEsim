@@ -30,10 +30,10 @@ def open_shop():
             print("You bought a torch")
             torch = True
         else:
-            print("OK.")
+            print("OK, good luck.")
 
         # Tee lisäominaisuus, että miekan osto tallentuu muuttujaan
         ## Tee ominaisuus, että voi ostaa soihdun
 
-print('{sword}')
-print('{torch}')
+#print('{sword}')
+#print('{torch}')
